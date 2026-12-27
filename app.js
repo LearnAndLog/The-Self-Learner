@@ -7,13 +7,13 @@
 const pdfData = [
     {
         id: 1,
-        title: "Electrostatics Complete Chapter Notes",
-        subject: "Physics",
-        size: "4.2 MB",
-        pages: "38 Pages",
-        downloads: "3.4k",
+        title: "TSL-Classesnotes-Lesson-9-The-Amazing-World-of-Solutes-Solvents-and-Solutions",
+        subject: "Science",
+        size: "443 kB",
+        pages: "3 Pages",
+        downloads: "34",
         tag: "Most Popular",
-        url: "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf"
+        url: "https://plant-pisces-e5f.notion.site/TSL-Classesnotes-Lesson-9-The-Amazing-World-of-Solutes-Solvents-and-Solutions-42a38527e9d080caa846f288a31040a2?pvs=74"
     },
     {
         id: 2,
