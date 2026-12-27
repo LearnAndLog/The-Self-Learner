@@ -1,0 +1,31 @@
+/* ============================================================
+The Self Learner - Custom Stylesheet (style.css)
+Tailwind CSS handles most layout & colors; custom rules go here.
+============================================================ /
+/ Custom styling for ad slots to clearly show placement /
+.ad-slot-pattern {
+background-image: repeating-linear-gradient(
+-45deg,
+rgba(99, 102, 241, 0.04),
+rgba(99, 102, 241, 0.04) 10px,
+rgba(99, 102, 241, 0.09) 10px,
+rgba(99, 102, 241, 0.09) 20px
+);
+}
+.dark .ad-slot-pattern {
+background-image: repeating-linear-gradient(
+-45deg,
+rgba(99, 102, 241, 0.08),
+rgba(99, 102, 241, 0.08) 10px,
+rgba(99, 102, 241, 0.14) 10px,
+rgba(99, 102, 241, 0.14) 20px
+);
+}
+/ Hide scrollbar for horizontal category pills & mobile sidebar */
+.no-scrollbar::-webkit-scrollbar {
+display: none;
+}
+.no-scrollbar {
+-ms-overflow-style: none;
+scrollbar-width: none;
+}
