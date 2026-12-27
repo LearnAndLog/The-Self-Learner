@@ -8,7 +8,7 @@ const pdfData = [
     {
         id: 1,
         title: "TSL-Classesnotes-Lesson-9-The-Amazing-World-of-Solutes-Solvents-and-Solutions",
-        subject: "Science",
+        subject: "Physics",
         size: "443 kB",
         pages: "3 Pages",
         downloads: "34",
